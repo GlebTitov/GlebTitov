@@ -210,12 +210,10 @@ These projects taught me how the web is built. Now I'm learning how it breaks.
 
 | Project / Проект | Stack | Description / Описание |
 |---|---|---|
-| [cookies](https://github.com/GlebTitov/cookies) | HTML | Cookie-related page / Страница про cookies |
-| [Website_language_teacher](https://github.com/GlebTitov/Website_language_teacher) | Vue | Website for a language teacher / Сайт преподавателя языка |
-| [teacher](https://github.com/GlebTitov/teacher) | Vue | Teacher landing page / Лендинг преподавателя |
-| [myporfolio](https://github.com/GlebTitov/myporfolio) | Vue | Personal portfolio / Личное портфолио |
-| [digital_agency](https://github.com/GlebTitov/digital_agency) | — | Digital agency website / Сайт digital-агентства |
-| [resume](https://github.com/GlebTitov/resume) | Vue | Resume page / Страница-резюме |
+| [teacher](https://github.com/GlebTitov/teacher) | Vue | Landing page for a language tutor / Лендинг репетитора по языкам |
+| [myporfolio](https://github.com/GlebTitov/myporfolio) | Vue | Personal portfolio website / Сайт-портфолио |
+| [resume](https://github.com/GlebTitov/resume) | Vue | Online resume page / Онлайн-резюме |
+| [counter](https://github.com/GlebTitov/counter) | — | Simple counter app / Простое приложение-счётчик |
 <!-- Add the remaining repositories here, one row each -->
 
 </details>
