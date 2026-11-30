@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:12306b,100:1f6feb&height=170&section=header&text=Gleb%20Titov&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Information%20Security%20%7C%20AppSec%20%7C%20Web%20%26%20API&descSize=17&descAlignY=60&animation=fadeIn" alt="Gleb Titov — Information Security, AppSec, Web and API" />
-
-<a href="https://github.com/GlebTitov"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=760&height=44&lines=Information+Security+Specialist;%D0%A1%D0%BF%D0%B5%D1%86%D0%B8%D0%B0%D0%BB%D0%B8%D1%81%D1%82+%D0%BF%D0%BE+%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%BE%D0%B9+%D0%B1%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D0%B8;Web+%26+API+Security;%D0%91%D0%B5%D0%B7%D0%BE%D0%BF%D0%B0%D1%81%D0%BD%D0%BE%D1%81%D1%82%D1%8C+%D0%B2%D0%B5%D0%B1-%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B9+%D0%B8+API;Vulnerability+Triage+%C2%B7+PoC+%C2%B7+Reporting;%D0%A2%D1%80%D0%B8%D0%B0%D0%B6+%D1%83%D1%8F%D0%B7%D0%B2%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B5%D0%B9+%C2%B7+PoC+%C2%B7+%D0%BE%D1%82%D1%87%D1%91%D1%82%D1%8B;OWASP+Top+10+%C2%B7+MITRE+ATT%26CK+%C2%B7+SSDLC" alt="Typing intro" /></a>
+<img src="https://raw.githubusercontent.com/GlebTitov/GlebTitov/main/banner.svg" width="900" alt="Gleb Titov — Information Security Specialist" />
 
 ![Open to work](https://img.shields.io/badge/Open_to-Work-2EA043?style=for-the-badge) ![Role](https://img.shields.io/badge/Information_Security_Specialist-1F6FEB?style=for-the-badge) ![Format](https://img.shields.io/badge/Remote_%C2%B7_Hybrid_%C2%B7_On--site-8957E5?style=for-the-badge) ![Employment](https://img.shields.io/badge/Full--time_%C2%B7_Part--time_%C2%B7_Project_%C2%B7_Internship-30363D?style=for-the-badge)
 
@@ -236,9 +234,5 @@ These projects taught me how the web is built. Now I'm learning how it breaks.
 <div align="center">
 
 <sub>🔐 Learning in public · Open to feedback · Учусь публично</sub>
-
-<img src="https://komarev.com/ghpvc/?username=GlebTitov&label=Profile%20views&color=1f6feb&style=flat-square" alt="Profile views" />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0d1117&height=100&section=footer" alt="" />
 
 </div>
